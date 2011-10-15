@@ -6,7 +6,7 @@ Through the use of modern collaboration tools (**message board, bug / feature re
 
 ## News
 
-* 2011-10-13/14: fill in the Download, SprtRoutinesFix and Home pages.
+* 2011-10-14/15: fill in the Download, SprtRoutinesFix and Home pages.
 * 2011-10-05: creation of the Wiki and [online HTML documentation](http://debrouxl.github.com/gcc4ti).
 * 2011: creation of the [Git repository on Github](https://github.com/debrouxl/gcc4ti).
 * 2010-04-05: after 5 days of downtime, the (former) server is back up. It may be down for short periods in the next few days, until I finish stabilizing it. Sorry for the inconvenience. -- Manoël
