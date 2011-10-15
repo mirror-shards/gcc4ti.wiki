@@ -32,8 +32,7 @@ Use [https://github.com/debrouxl/gcc4ti](https://github.com/debrouxl/gcc4ti) for
 ## How to contact us
 
 * You can find us and talk to us on the official forum at [http://www.yaronet.com/gcc4ti](http://www.yaronet.com/gcc4ti)
-
 * You can chat with us on the official IRC Chan:
-* Server : irc.worldnet.net
-* Chan: #GCC4TI
-* URL for compatible IRC client : [irc://irc.worldnet.net/#GCC4TI](irc://irc.worldnet.net/#GCC4TI)
+    * Server : irc.worldnet.net
+    * Chan: #GCC4TI
+    * URL for compatible IRC client : [irc://irc.worldnet.net/#GCC4TI](irc://irc.worldnet.net/#GCC4TI)
