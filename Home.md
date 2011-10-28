@@ -10,7 +10,7 @@ Through the use of modern collaboration tools (**message board, bug / feature re
 * 2011-10-05: creation of the Wiki and [online HTML documentation](http://debrouxl.github.com/gcc4ti).
 * 2011: creation of the [Git repository on Github](https://github.com/debrouxl/gcc4ti).
 * 2010-04-05: after 5 days of downtime, the (former) server is back up. It may be down for short periods in the next few days, until I finish stabilizing it. Sorry for the inconvenience. -- Manoël
-* 2009-09-23: **erratum** for GCC4TI 0.96 Beta 10: see [how to fix a bug](SprtRoutinesFix) on sprite routines that slipped through our testing.
+* 2009-09-23: **erratum** for GCC4TI 0.96 Beta 10: see [how to fix a bug](wiki/SprtRoutinesFix) on sprite routines that slipped through our testing.
 * 2009-06-30: GCC4TI 0.96 Beta 10 was released ! Improved build scripts, optimizations in the library, expanded documentation and more. More information [on the official message board](http://www.yaronet.com/en/posts.php?s=122804).
 * 2009-01-13: we have launched a request for community input on the way to go forward with IDE tools and underlying tools. More information [on the official message board](http://www.yaronet.com/en/posts.php?s=118173).
 * 2009-01-12: we have been featured on [TI-FR](http://www.ti-fr.com/), [TI-Freakware](http://tifreakware.ath.cx/index.php?act=site) and now [ticalc.org](http://www.ticalc.org/archives/news/articles/14/144/144591.html)!
@@ -19,7 +19,7 @@ Through the use of modern collaboration tools (**message board, bug / feature re
 
 ## Download information
 
-See the [Download](Download) page.
+See the [Download](wiki/Download) page.
 
 ## Bug reports, feature requests
 
