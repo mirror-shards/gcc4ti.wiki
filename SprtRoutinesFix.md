@@ -33,7 +33,7 @@ This is because besides a slight change in the Sprite8/16/32 routines, **the rec
 
 2. a significant size & speed optimization on qsort(), which was reported to be slow (it was, indeed, and it could be made faster by using a simple, well-known tweak for the algorithm);
 
-3. further optimization of the ClipSprite8/16/32 routines (same prototype as Sprite8/16/32) that Joey Adams contributed to TIGCC in **2005**;
+3. new ClipSprite8/16/32 routines (same prototype as Sprite8/16/32) that Joey Adams contributed to TIGCC in **2005**;
 
 4. support for MIN_AMS 301 and 310. 
 
